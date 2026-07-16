@@ -42,3 +42,4 @@ I bridge the gap between strategy and execution — managing complex web project
 ---
 
 *Building for the web since the days of Macromedia and table layouts — and still enjoying it.*
+
