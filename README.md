@@ -39,13 +39,6 @@ I bridge the gap between strategy and execution — managing complex web project
 | [**a11y-scanner**](https://github.com/markuspat2/a11y-scanner) | Accessibility scanning tool |
 | [**Garden-monitor**](https://github.com/markuspat2/Garden-monitor) | App for monitoring my indoor garden 🌿 |
 
-## 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=markuspat2&show_icons=true&theme=default&hide_border=true" alt="Mark's GitHub stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=markuspat2&hide_border=true" alt="GitHub streak" height="165" />
-</p>
-
 ---
 
-*Building for the web since the days of table layouts — and still enjoying it.*
+*Building for the web since the days of Macromedia and table layouts — and still enjoying it.*
