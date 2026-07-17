@@ -2,7 +2,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=markuspat2&color=blue&style=flat)
 
-**Technical Project Manager & Web Developer** based in St. Louis, MO 🌉
+**Technical Project Manager & Web Developer** based in St. Louis, MO**
 
 I bridge the gap between strategy and execution — managing complex web projects while staying hands-on with the code. My background spans e-commerce platforms, custom tooling, and full-stack web development.
 
@@ -35,8 +35,9 @@ I bridge the gap between strategy and execution — managing complex web project
 
 | Project | Description |
 | --- | --- |
+| [**Content Security Policy Plugin**]((https://github.com/markuspat2/csp-reporting-plugin)) | Wordpress plugin for reporting, testing and applying Content Security Policies |
 | [**Matchbox-Triage**](https://github.com/markuspat2/Matchbox-Triage) | Troubleshooting plugin for triaging issues on WordPress sites |
-| [**a11y-scanner**](https://github.com/markuspat2/a11y-scanner) | Accessibility scanning tool |
+| [**a11y-scanner**](https://github.com/markuspat2/a11y-scanner) | Simple Accessibility scanning tool |
 | [**Garden-monitor**](https://github.com/markuspat2/Garden-monitor) | App for monitoring my indoor garden 🌿 |
 
 ---
