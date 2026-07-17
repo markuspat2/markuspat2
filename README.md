@@ -46,13 +46,6 @@ I write about web development, security, and AI on the [Matchbox Design Group bl
 
 - [Why Your Website's Contact Form Is an Open Door for AI Spam — and How to Close It](https://matchboxdesigngroup.com/blog/why-your-websites-contact-form-is-an-open-door-for-ai-spam-and-how-to-close-it/) — how AI-powered bots have escalated form spam, and closing the door with Cloudflare Turnstile
 
-## 📊 GitHub Stats
-
-![Followers](https://img.shields.io/github/followers/markuspat2?label=Followers&style=for-the-badge&logo=github&color=blue)
-![Total Stars](https://img.shields.io/github/stars/markuspat2?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=yellow)
-![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmarkuspat2&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=orange)
-![Member Since](https://img.shields.io/badge/Member_Since-2012-lightgrey?style=for-the-badge&logo=github)
-
 ---
 
 *Building for the web since the days of Macromedia and table layouts — and still enjoying it.*
